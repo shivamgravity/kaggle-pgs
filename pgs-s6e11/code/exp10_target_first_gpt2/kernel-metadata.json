@@ -4,10 +4,10 @@
   "code_file": "model.ipynb",
   "language": "python",
   "kernel_type": "notebook",
-  "is_private": "false",
-  "enable_gpu": "true",
-  "enable_tpu": "false",
-  "enable_internet": "true",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
   "dataset_sources": [
     "uditjain13/credit-card-fraud-detection-2026"
   ],
