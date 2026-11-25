@@ -153,15 +153,15 @@ def main():
     sub.to_csv(sub_path_apex, index=False)
     print(f"✅ Exported: {sub_path_apex}")
 
-    # 3. Load Shield V8 Test Predictions
-    sub_shield_v8 = pd.read_csv(SUB_DIR / "sovereign_cv952774_shield_v8_submission.csv")["is_fraud"].values
+    # 3. Load Shield V9 Test Predictions (Peak CV 0.952778 / Mean Fold 0.952782)
+    sub_shield_v9 = pd.read_csv(SUB_DIR / "sovereign_cv952782_shield_v9_submission.csv")["is_fraud"].values
 
     # 4. Generate Sovereign Power-Scaled Dual-Shield Apex V9
     print("\n--- Generating Sovereign Power-Scaled Dual-Shield Apex V9 ---")
     alpha = 3.5
     w_shield = 0.05
     z_apex = rl_asym(apex_v9, alpha=alpha)
-    z_shield = rl_asym(sub_shield_v8, alpha=alpha)
+    z_shield = rl_asym(sub_shield_v9, alpha=alpha)
     z_fused = (1.0 - w_shield) * z_apex + w_shield * z_shield
     fused_v9 = apply_rank_preserving_manifold(z_fused, zall_te)
 
@@ -171,8 +171,8 @@ def main():
     sub.to_csv(sub_path_dual, index=False)
     print(f"✅ Exported: {sub_path_dual}")
 
-    corr = spearmanr(apex_v9, sub_shield_v8).statistic
-    print(f"\nFinal Apex V9 vs Shield V8 Correlation: {corr:.6f} (Diversity: {(1-corr)*100:.2f}%)")
+    corr = spearmanr(apex_v9, sub_shield_v9).statistic
+    print(f"\nFinal Apex V9 vs Shield V9 Correlation: {corr:.6f} (Diversity: {(1-corr)*100:.2f}%)")
     print("=" * 80)
     print("🏆 ALL V9 SUBMISSIONS GENERATED SUCCESSFULLY")
     print("=" * 80)
