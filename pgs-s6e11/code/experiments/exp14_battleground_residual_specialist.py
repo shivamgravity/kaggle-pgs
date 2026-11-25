@@ -43,12 +43,12 @@ def main():
     n_train = len(train)
     n_test = len(test)
 
-    # 1. Load Sovereign Shield V6 as Margin Anchor
-    oof_shield = np.load(OOF_DIR / "oof_sovereign_cv952660_shield.npy")
-    test_shield = pd.read_csv(SUB_DIR / "sovereign_cv952660_shield_submission.csv")["is_fraud"].values
+    # 1. Load Sovereign Shield V10 as Margin Anchor
+    oof_shield = np.load(OOF_DIR / "oof_sovereign_cv952800_shield_v10.npy")
+    test_shield = pd.read_csv(SUB_DIR / "sovereign_cv952800_shield_v10_submission.csv")["is_fraud"].values
 
     base_auc = roc_auc_score(y_train, oof_shield)
-    print(f"Base Sovereign Shield V6 OOF AUC: {base_auc:.6f}")
+    print(f"Base Sovereign Shield V10 OOF AUC: {base_auc:.6f}")
 
     r_tr_shield = U(oof_shield)
     r_te_shield = U(test_shield)
@@ -177,17 +177,17 @@ def main():
 
     tot_auc = roc_auc_score(y_train, oof_preds)
     tot_bg_auc = roc_auc_score(y_train[bg_mask_tr], oof_preds[bg_mask_tr])
-    print(f"\n🏆 Residual Model Total AUC: {tot_auc:.6f} (Lift vs Shield V6: {(tot_auc - base_auc)*1e5:+.2f} pts)")
+    print(f"\n🏆 Residual Model Total AUC: {tot_auc:.6f} (Lift vs Shield V10: {(tot_auc - base_auc)*1e5:+.2f} pts)")
     print(f"🏆 Battleground AUC:         {tot_bg_auc:.6f} (Lift inside BG: {(tot_bg_auc - base_bg_auc)*1e5:+.2f} pts)")
 
     # Test Rank Fusion with Delta
-    print("\n--- Evaluating Fusion of Raw Delta with Sovereign Shield V6 ---")
+    print("\n--- Evaluating Fusion of Raw Delta with Sovereign Shield V10 ---")
     r_delta = U(oof_delta)
     for w in [0.005, 0.01, 0.02, 0.03, 0.05, 0.10]:
         cand_blend = (1.0 - w) * r_tr_shield + w * r_delta
         auc_blend = roc_auc_score(y_train, cand_blend)
         lift = (auc_blend - base_auc) * 1e5
-        print(f"Shield V6 + {w*100:4.1f}% Delta: AUC = {auc_blend:.6f} (Lift: {lift:+.2f} pts)")
+        print(f"Shield V10 + {w*100:4.1f}% Delta: AUC = {auc_blend:.6f} (Lift: {lift:+.2f} pts)")
 
     # Save outputs
     np.save(OUT_DIR / "oof_exp14_battleground_specialist.npy", oof_preds)

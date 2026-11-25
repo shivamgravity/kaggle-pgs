@@ -1,0 +1,1566 @@
+[
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Visa', 'Online')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 435
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Online', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Online",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 317
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'POS', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "POS",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 367
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Online', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Online",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 363
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Online', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Online",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 343
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Online', '3D Secure')__mr45.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Online",
+      "3D Secure"
+    ],
+    "mr": 45.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 243
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Visa', 'POS')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 220
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'POS', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "POS",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 299
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Groceries', 'Mastercard', 'Online')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 127
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Restaurants', 'Visa', 'Online')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 162
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'Android Phone', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 100
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'iPhone', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 67
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Online', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Online",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 132
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Mastercard', 'POS')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 173
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'POS', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "POS",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 174
+  },
+  {
+    "name": "channel__device_type__auth_method_('POS', 'Android Phone', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 120
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'iPhone', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 95
+  },
+  {
+    "name": "merchant_category__channel__auth_method_('Groceries', 'Online', '3D Secure')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Online",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 50
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Online Retail', 'Android Phone', '3D Secure')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 76
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Online', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Online",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 122
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Restaurants', 'Visa', 'POS')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 124
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Online', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Online",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 121
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Contactless', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Contactless",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 187
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'iPhone', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 39
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Restaurants', 'Mastercard', 'Online')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Online"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 44
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'POS', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "POS",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 144
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'POS Terminal', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Groceries', 'Mastercard', 'POS')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 52
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'POS', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "POS",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 111
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Groceries', 'Android Phone', '3D Secure')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 57
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Mastercard', 'Online')__mr42.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online"
+    ],
+    "mr": 42.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 43
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Online', 'OTP')__mr48.0_vel6.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Online",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 6.0,
+    "amt": 150.0,
+    "n_new": 75
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Online', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Online",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 91
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'POS', 'PIN')__mr42.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "POS",
+      "PIN"
+    ],
+    "mr": 42.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 109
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Restaurants', 'Mastercard', 'POS')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 40
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Online Retail', 'Android Phone', 'PIN')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 68
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Visa', 'Contactless')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 95
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Online Retail', 'iPhone', '3D Secure')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 48
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'POS Terminal', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 38
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Contactless', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Contactless",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 120
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Contactless', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Contactless",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 110
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Groceries', 'Visa', 'Contactless')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Contactless"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 71
+  },
+  {
+    "name": "channel__device_type__auth_method_('POS', 'Android Phone', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "POS",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 44
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Fuel', 'Visa', 'POS')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 44
+  },
+  {
+    "name": "merchant_category__channel__auth_method_('Groceries', 'POS', 'OTP')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "POS",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 58
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'POS', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "POS",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 32
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Groceries', 'iPhone', 'OTP')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 29
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Groceries', 'iPhone', '3D Secure')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 25
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'In-App', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "In-App",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 110
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Online Retail', 'POS Terminal', '3D Secure')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 32
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'In-App', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "In-App",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 79
+  },
+  {
+    "name": "channel__device_type__auth_method_('POS', 'iPhone', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "POS",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Online Retail', 'iPhone', 'OTP')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 31
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'POS', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "POS",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 40
+  },
+  {
+    "name": "channel__device_type__auth_method_('Contactless', 'Android Phone', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Contactless",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 92
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'Windows PC', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Groceries', 'Visa', 'In-App')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "In-App"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 60
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'Android Phone', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 33
+  },
+  {
+    "name": "channel__device_type__auth_method_('POS', 'Android Phone', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "POS",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 37
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Contactless', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Contactless",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 60
+  },
+  {
+    "name": "channel__device_type__auth_method_('Contactless', 'Android Phone', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Contactless",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 38
+  },
+  {
+    "name": "merchant_category__device_type__auth_method_('Restaurants', 'iPhone', 'OTP')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 28
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'POS', 'PIN')__mr48.0_vel6.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "POS",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 6.0,
+    "amt": 150.0,
+    "n_new": 53
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Groceries', 'Mastercard', 'Contactless')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Contactless"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 34
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'In-App', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "In-App",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 88
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Streaming', 'Visa', 'POS')__mr48.0_vel7.0_amt50.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Streaming",
+      "Visa",
+      "POS"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 50.0,
+    "n_new": 25
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Mastercard', 'In-App')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "In-App"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 37
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Contactless', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Contactless",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 42
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'In-App', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "In-App",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 68
+  },
+  {
+    "name": "channel__device_type__auth_method_('Online', 'Windows PC', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online",
+      "Windows PC",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Contactless', 'Biometric')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Contactless",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 45
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Visa', 'In-App')__mr45.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "In-App"
+    ],
+    "mr": 45.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 30
+  },
+  {
+    "name": "channel__device_type__auth_method_('In-App', 'Android Phone', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "In-App",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 40
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'In-App', 'OTP')__mr42.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "In-App",
+      "OTP"
+    ],
+    "mr": 42.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 25
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'Contactless', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "Contactless",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 60
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'Contactless', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "Contactless",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 41
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'In-App', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "In-App",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 41
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'In-App', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "In-App",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 43
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'In-App', 'Biometric')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "In-App",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 45
+  },
+  {
+    "name": "merchant_category__card_type__channel_('Online Retail', 'Amex', 'Online')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel"
+    ],
+    "vals": [
+      "Online Retail",
+      "Amex",
+      "Online"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 31
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'In-App', '3D Secure')__mr48.0_vel6.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "In-App",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 6.0,
+    "amt": 150.0,
+    "n_new": 41
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'ATM', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "ATM",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 36
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'ATM', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "ATM",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'In-App', 'No Authentication')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "In-App",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 31
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'ATM', 'OTP')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "ATM",
+      "OTP"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 37
+  },
+  {
+    "name": "card_type__channel__auth_method_('RuPay', 'POS', '3D Secure')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "RuPay",
+      "POS",
+      "3D Secure"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 30
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'ATM', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "ATM",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 37
+  },
+  {
+    "name": "card_type__channel__auth_method_('RuPay', 'POS', 'PIN')__mr48.0_vel7.0_amt150.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "RuPay",
+      "POS",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 150.0,
+    "n_new": 26
+  },
+  {
+    "name": "card_type__channel__auth_method_('Visa', 'ATM', 'Biometric')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Visa",
+      "ATM",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 30
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'ATM', 'No Authentication')__mr48.0_vel7.0_amt100.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "ATM",
+      "No Authentication"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 100.0,
+    "n_new": 29
+  },
+  {
+    "name": "card_type__channel__auth_method_('Mastercard', 'ATM', 'PIN')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "Mastercard",
+      "ATM",
+      "PIN"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 27
+  },
+  {
+    "name": "card_type__channel__auth_method_('RuPay', 'Online', 'Biometric')__mr48.0_vel7.0_amt75.0",
+    "cols": [
+      "card_type",
+      "channel",
+      "auth_method"
+    ],
+    "vals": [
+      "RuPay",
+      "Online",
+      "Biometric"
+    ],
+    "mr": 48.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 25
+  }
+]
