@@ -1,0 +1,166 @@
+[
+  {
+    "type": "wealth_corridor",
+    "name": "WEALTH__bal5000_age12_vel7.5_mr50.0_amt180.0",
+    "mr": 50.0,
+    "vel": 7.5,
+    "amt": 180.0,
+    "bal": 5000.0,
+    "card_age": 12,
+    "n_new": 78
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__Groceries_Visa_POS_Android_PIN",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__Groceries_Visa_InApp_Android_OTP",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "In-App",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__Electronics_Visa_Contactless_Android_PIN",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__Groceries_Visa_Online_ATM_OTP",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "ATM Machine",
+      "OTP"
+    ],
+    "mr": 58.0,
+    "vel": 9.0,
+    "amt": 280.0,
+    "n_new": 12
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__OnlineRetail_Amex_POS_Android_OTP",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Amex",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__OnlineRetail_Mastercard_Online_POSTerminal_OTP",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__Restaurants_Visa_Online_POSTerminal_Biometric",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "Biometric"
+    ],
+    "mr": 42.0,
+    "vel": 6.0,
+    "amt": 60.0,
+    "n_new": 0
+  }
+]
