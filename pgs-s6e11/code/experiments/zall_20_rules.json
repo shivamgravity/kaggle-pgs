@@ -1,0 +1,3573 @@
+[
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Utilities__mr45.0_vel8.0_amt75.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Utilities"
+    ],
+    "mr": 45.0,
+    "vel": 8.0,
+    "amt": 75.0,
+    "n_new": 243,
+    "n_accepted_new": 243,
+    "auc": 0.9530081629785826,
+    "gain_pts": 0.3828742737854718
+  },
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Healthcare__mr40.0_vel8.0_amt75.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Healthcare"
+    ],
+    "mr": 40.0,
+    "vel": 8.0,
+    "amt": 75.0,
+    "n_new": 176,
+    "n_accepted_new": 176,
+    "auc": 0.9530098400034511,
+    "gain_pts": 0.16770248685293865
+  },
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Electronics__mr50.0_vel8.0_amt150.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Electronics"
+    ],
+    "mr": 50.0,
+    "vel": 8.0,
+    "amt": 150.0,
+    "n_new": 146,
+    "n_accepted_new": 146,
+    "auc": 0.9530121301889835,
+    "gain_pts": 0.22901855323276266
+  },
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Streaming__mr50.0_vel7.0_amt75.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Streaming"
+    ],
+    "mr": 50.0,
+    "vel": 7.0,
+    "amt": 75.0,
+    "n_new": 118,
+    "n_accepted_new": 118,
+    "auc": 0.9530154994030424,
+    "gain_pts": 0.3369214058968062
+  },
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Travel__mr50.0_vel8.0_amt150.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Travel"
+    ],
+    "mr": 50.0,
+    "vel": 8.0,
+    "amt": 150.0,
+    "n_new": 50,
+    "n_accepted_new": 50,
+    "auc": 0.9530164414554791,
+    "gain_pts": 0.09420524367254046
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'POS', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "POS",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 29,
+    "n_accepted_new": 29,
+    "auc": 0.9530165543178108,
+    "gain_pts": 0.011286233170260118
+  },
+  {
+    "type": "cat_corridor",
+    "name": "CAT__Gaming__mr45.0_vel8.0_amt75.0",
+    "cols": [
+      "merchant_category"
+    ],
+    "vals": [
+      "Gaming"
+    ],
+    "mr": 45.0,
+    "vel": 8.0,
+    "amt": 75.0,
+    "n_new": 29,
+    "n_accepted_new": 29,
+    "auc": 0.9530169792917231,
+    "gain_pts": 0.042497391228302206
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 27,
+    "n_accepted_new": 27,
+    "auc": 0.9530171552972979,
+    "gain_pts": 0.017600557478125722
+  },
+  {
+    "type": "4way_b",
+    "name": "4WAY_B__('Groceries', 'Online', 'Windows PC', '3D Secure')__mr52.0_vel8.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Online",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 52.0,
+    "vel": 8.5,
+    "amt": 80.0,
+    "n_new": 27,
+    "n_accepted_new": 27,
+    "auc": 0.9530172681596296,
+    "gain_pts": 0.011286233170260118
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'POS Terminal', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 26,
+    "n_accepted_new": 26,
+    "auc": 0.953017444786693,
+    "gain_pts": 0.017662706341958767
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Contactless', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Contactless",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 26,
+    "n_accepted_new": 26,
+    "auc": 0.9530177949333765,
+    "gain_pts": 0.03501466834254785
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 25,
+    "n_accepted_new": 25,
+    "auc": 0.9530180738574652,
+    "gain_pts": 0.027892408871466046
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'POS', 'Android Phone', 'OTP')__mr45.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 45.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 25,
+    "n_accepted_new": 25,
+    "auc": 0.9530181771488724,
+    "gain_pts": 0.010329140720521934
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'Android Phone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 25,
+    "n_accepted_new": 25,
+    "auc": 0.9530182044943714,
+    "gain_pts": 0.0027345498976316662
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Windows PC', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 24,
+    "n_accepted_new": 15,
+    "auc": 0.9530183034353583,
+    "gain_pts": 0.009894098695895082
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'Online', 'iPhone', '3D Secure')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 24,
+    "n_accepted_new": 24,
+    "auc": 0.9530184549542815,
+    "gain_pts": 0.015151892318598925
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'POS', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 23,
+    "n_accepted_new": 23,
+    "auc": 0.9530190309499265,
+    "gain_pts": 0.057599564495802724
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 23,
+    "n_accepted_new": 23,
+    "auc": 0.9530192095657533,
+    "gain_pts": 0.017861582679579158
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'Windows PC', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 23,
+    "n_accepted_new": 23,
+    "auc": 0.9530192682342782,
+    "gain_pts": 0.005866852492708574
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'Online', 'iPhone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 23,
+    "n_accepted_new": 23,
+    "auc": 0.9530193607117836,
+    "gain_pts": 0.009247750543117661
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Mastercard', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530198272011352,
+    "gain_pts": 0.0466489351591548
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'Online', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530200767909613,
+    "gain_pts": 0.02495898261400953
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'Windows PC', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 13,
+    "auc": 0.953020102893483,
+    "gain_pts": 0.0026102521699655767
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Android Phone', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530201936308202,
+    "gain_pts": 0.009073733719944244
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'POS', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530205598119099,
+    "gain_pts": 0.036618108967267915
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'Android Phone', '3D Secure')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530206292943366,
+    "gain_pts": 0.0069482426701128475
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'iPhone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 22,
+    "n_accepted_new": 22,
+    "auc": 0.9530208276735015,
+    "gain_pts": 0.01983791648729749
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'In-App', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "In-App",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530210043005647,
+    "gain_pts": 0.017662706319754307
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'POS', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "POS",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530211717295964,
+    "gain_pts": 0.016742903174993273
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530212976431891,
+    "gain_pts": 0.012591359266345137
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Contactless', 'Android Phone', '3D Secure')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530214479191352,
+    "gain_pts": 0.015027594613137296
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'Contactless', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Contactless",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530216026697995,
+    "gain_pts": 0.015475066428294326
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.95302186294923,
+    "gain_pts": 0.026027943045292545
+  },
+  {
+    "type": "4way_b",
+    "name": "4WAY_B__('Online Retail', 'POS', 'Android Phone', 'No Authentication')__mr52.0_vel8.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "POS",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 52.0,
+    "vel": 8.5,
+    "amt": 80.0,
+    "n_new": 21,
+    "n_accepted_new": 21,
+    "auc": 0.9530223953163741,
+    "gain_pts": 0.0532367144145951
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'POS', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530230228955738,
+    "gain_pts": 0.06275791997190083
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'POS', 'POS Terminal', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530231193506062,
+    "gain_pts": 0.009645503240562903
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Healthcare', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Healthcare",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530233586237216,
+    "gain_pts": 0.023927311532112583
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'ATM', 'Android Phone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "ATM",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530234964698956,
+    "gain_pts": 0.013784617403089783
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'In-App', 'iPhone', '3D Secure')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "In-App",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530236369263216,
+    "gain_pts": 0.014045642604543218
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'iPhone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "iPhone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530236943518693,
+    "gain_pts": 0.005742554765042485
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530240379107735,
+    "gain_pts": 0.03435589042144471
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'POS Terminal', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530242216228071,
+    "gain_pts": 0.018371203358569232
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Contactless', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Contactless",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 20,
+    "auc": 0.9530244758116491,
+    "gain_pts": 0.025418884197492275
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Streaming', 'Visa', 'POS', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Streaming",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 18,
+    "auc": 0.9530246657385686,
+    "gain_pts": 0.01899269195249076
+  },
+  {
+    "type": "4way_b",
+    "name": "4WAY_B__('Online Retail', 'Online', 'iPhone', '3D Secure')__mr52.0_vel8.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 52.0,
+    "vel": 8.5,
+    "amt": 80.0,
+    "n_new": 20,
+    "n_accepted_new": 12,
+    "auc": 0.9530248622532675,
+    "gain_pts": 0.019651469895798357
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'Online', 'iPhone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "Online",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530250129021067,
+    "gain_pts": 0.015064883918114447
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530253219062443,
+    "gain_pts": 0.030900413761081325
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'POS', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "POS",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530257163029168,
+    "gain_pts": 0.0394396672431796
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Contactless', 'Android Phone', '3D Secure')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530258372446005,
+    "gain_pts": 0.01209416837788524
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Windows PC', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Windows PC",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530259378014578,
+    "gain_pts": 0.010055685728538322
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Contactless', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Contactless",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530262465569999,
+    "gain_pts": 0.03087555420222543
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.953026434868049,
+    "gain_pts": 0.01883110491984752
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Contactless', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.953026631009855,
+    "gain_pts": 0.019614180590821206
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Contactless', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.953026758912211,
+    "gain_pts": 0.012790235603965527
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Streaming', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Streaming",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 19,
+    "n_accepted_new": 19,
+    "auc": 0.9530273818923947,
+    "gain_pts": 0.062298018366213626
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'POS', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "POS",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530277633621043,
+    "gain_pts": 0.03814697095982922
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'Online', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.953028030602207,
+    "gain_pts": 0.026724010271372833
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530282243823562,
+    "gain_pts": 0.019378014926019205
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Android Phone', 'No Authentication')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530286901259213,
+    "gain_pts": 0.04657435650479158
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'In-App', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "In-App",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530287688063794,
+    "gain_pts": 0.00786804581487388
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'Android Phone', 'No Authentication')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.953029785313152,
+    "gain_pts": 0.10165067725331767
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Contactless', 'Android Phone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530298904690249,
+    "gain_pts": 0.010515587289816608
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'POS Terminal', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.953030107492848,
+    "gain_pts": 0.02170238231347099
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Online', 'Android Phone', 'No Authentication')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530306230797998,
+    "gain_pts": 0.05155869517992073
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Online', 'Windows PC', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "Windows PC",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530306911949518,
+    "gain_pts": 0.006811515196325502
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'POS Terminal', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530307468803312,
+    "gain_pts": 0.005568537941869067
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Streaming', 'Visa', 'Online', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Streaming",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 18,
+    "n_accepted_new": 18,
+    "auc": 0.9530309701190403,
+    "gain_pts": 0.022323870907392518
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Mastercard', 'Online', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 17,
+    "n_accepted_new": 14,
+    "auc": 0.9530310470593304,
+    "gain_pts": 0.007694029013904924
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'Online', 'iPhone', 'PIN')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Online",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530312147369577,
+    "gain_pts": 0.016767762733849167
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'POS', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 17,
+    "n_accepted_new": 15,
+    "auc": 0.953031286208148,
+    "gain_pts": 0.0071471190299376985
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Contactless', 'Android Phone', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Contactless",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530313671259651,
+    "gain_pts": 0.008091781711350166
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'POS', 'Android Phone', 'Biometric')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "POS",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530314027994113,
+    "gain_pts": 0.0035673446197037606
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'POS', 'Windows PC', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530315737087796,
+    "gain_pts": 0.017090936821340108
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Contactless', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Contactless",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530316612143759,
+    "gain_pts": 0.008750559632453303
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'Windows PC', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "Windows PC",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.953031739521941,
+    "gain_pts": 0.00783075650989673
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'iPhone', 'Biometric')__mr45.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "Biometric"
+    ],
+    "mr": 45.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.953031766370249,
+    "gain_pts": 0.0026848308021243383
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'POS Terminal', 'No Authentication')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "No Authentication"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.953032327574465,
+    "gain_pts": 0.05612042159874875
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'iPhone', '3D Secure')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530325572766556,
+    "gain_pts": 0.02297021906016994
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Online', 'Windows PC', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "Windows PC",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 17,
+    "auc": 0.9530326734950256,
+    "gain_pts": 0.011621837003872315
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Utilities', 'Mastercard', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Utilities",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 17,
+    "n_accepted_new": 14,
+    "auc": 0.9530327970469616,
+    "gain_pts": 0.012355193601543135
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Mastercard', 'Online', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530329158755841,
+    "gain_pts": 0.011882862249734671
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'Online', 'Android Phone', 'PIN')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.953033006364326,
+    "gain_pts": 0.00904887418329281
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt250.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 250.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530332481233958,
+    "gain_pts": 0.024175906987444762
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Mastercard', 'POS', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Mastercard",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530333722968203,
+    "gain_pts": 0.01241734244317172
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'In-App', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "In-App",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530334620397758,
+    "gain_pts": 0.008974295551134048
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.953033583602948,
+    "gain_pts": 0.012156317219513824
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Contactless', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530338258592086,
+    "gain_pts": 0.02422562606074763
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Contactless', 'iPhone', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Contactless",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530339189582027,
+    "gain_pts": 0.009309899406950706
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'POS', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530341005571747,
+    "gain_pts": 0.018159897208214204
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Healthcare', 'Mastercard', 'Online', 'Android Phone', '3D Secure')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Healthcare",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.953034173022747,
+    "gain_pts": 0.007246557220952354
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Healthcare', 'Visa', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Healthcare",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530342452397234,
+    "gain_pts": 0.007221697639892
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'In-App', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "In-App",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530343634468572,
+    "gain_pts": 0.011820713385901627
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'Online', 'iPhone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530345250338963,
+    "gain_pts": 0.016158703908253358
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'POS', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.953034807065428,
+    "gain_pts": 0.02820315316842681
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'POS', 'POS Terminal', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530349974895385,
+    "gain_pts": 0.019042411047998087
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530351125892291,
+    "gain_pts": 0.011509969066736403
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530353707555981,
+    "gain_pts": 0.025816636894937517
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'Online', 'iPhone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530354588826833,
+    "gain_pts": 0.008812708518490808
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Contactless', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Contactless",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530357085968073,
+    "gain_pts": 0.024971412404539706
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Contactless', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Contactless",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530359469998386,
+    "gain_pts": 0.023840303131628104
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Online', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530360404717257,
+    "gain_pts": 0.009347188711927856
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'Online', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530361539555463,
+    "gain_pts": 0.011348382056297623
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Utilities', 'Visa', 'Online', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Utilities",
+      "Visa",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 16,
+    "n_accepted_new": 16,
+    "auc": 0.9530364180882058,
+    "gain_pts": 0.02641326595220761
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'Online', 'POS Terminal', 'OTP')__mr60.0_vel9.5_amt180.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 180.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530366602201688,
+    "gain_pts": 0.024213196292421912
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt400.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 400.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530368563619744,
+    "gain_pts": 0.019614180568616746
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Electronics', 'Visa', 'Online', 'iPhone', 'OTP')__mr60.0_vel9.5_amt250.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Electronics",
+      "Visa",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 250.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530370868099514,
+    "gain_pts": 0.0230447976923287
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Mastercard', 'Online', 'iPhone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530371949489698,
+    "gain_pts": 0.010813901840656115
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'Online', 'Android Phone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530372162038803,
+    "gain_pts": 0.002125491049831396
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'Online', 'POS Terminal', '3D Secure')__mr45.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 45.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530372911554068,
+    "gain_pts": 0.007495152654080073
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Fuel', 'Visa', 'POS', 'iPhone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Fuel",
+      "Visa",
+      "POS",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530374574657592,
+    "gain_pts": 0.01663103523785736
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'In-App', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "In-App",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 13,
+    "auc": 0.9530375976735896,
+    "gain_pts": 0.014020783045687324
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'Online', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.953037904067475,
+    "gain_pts": 0.03063938853742343
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530382915034754,
+    "gain_pts": 0.03874360003930377
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Gaming', 'Visa', 'Online', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Gaming",
+      "Visa",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530385195897957,
+    "gain_pts": 0.0228086320275267
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'In-App', 'POS Terminal', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "In-App",
+      "POS Terminal",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530386405314795,
+    "gain_pts": 0.01209416837788524
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'In-App', 'iPhone', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "In-App",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530386944766909,
+    "gain_pts": 0.00539452114090011
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'Windows PC', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "Windows PC",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.953038715980197,
+    "gain_pts": 0.0021503506086872903
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'iPhone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530387433256957,
+    "gain_pts": 0.0027345498754272057
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Mastercard', 'Online', 'iPhone', 'No Authentication')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "No Authentication"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530391472932931,
+    "gain_pts": 0.040396759737326704
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'In-App', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "In-App",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530392863824442,
+    "gain_pts": 0.013908915108551412
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'Online', 'Android Phone', 'OTP')__mr60.0_vel6.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 6.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530393651872,
+    "gain_pts": 0.007880475583199598
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'POS', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530396163928967,
+    "gain_pts": 0.02512056966885723
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Groceries', 'Visa', 'POS', 'POS Terminal', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Groceries",
+      "Visa",
+      "POS",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530398289420017,
+    "gain_pts": 0.02125491049831396
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Healthcare', 'Mastercard', 'Online', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Healthcare",
+      "Mastercard",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530400040774925,
+    "gain_pts": 0.017513549077641244
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Healthcare', 'Visa', 'Online', 'iPhone', 'PIN')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Healthcare",
+      "Visa",
+      "Online",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530400598871698,
+    "gain_pts": 0.005580967732399245
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Amex', 'Online', 'iPhone', 'OTP')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Amex",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530401414264753,
+    "gain_pts": 0.00815393055297875
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'In-App', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "In-App",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530402869791081,
+    "gain_pts": 0.014555263283533293
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Mastercard', 'POS', 'Android Phone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Mastercard",
+      "POS",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530403130816298,
+    "gain_pts": 0.0026102521699655767
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Contactless', 'Windows PC', '3D Secure')__mr60.0_vel9.5_amt120.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 120.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530405273709031,
+    "gain_pts": 0.02142892732148738
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Contactless', 'iPhone', 'PIN')__mr60.0_vel9.5_amt120.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Contactless",
+      "iPhone",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 120.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530407323378471,
+    "gain_pts": 0.02049669440840063
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'In-App', 'POS Terminal', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "In-App",
+      "POS Terminal",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530408890772748,
+    "gain_pts": 0.015673942765914717
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'Android Phone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "Android Phone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530411062253954,
+    "gain_pts": 0.021714812059592248
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'POS Terminal', 'Biometric')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "POS Terminal",
+      "Biometric"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530411412773532,
+    "gain_pts": 0.0035051957780751763
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'Online', 'iPhone', 'No Authentication')__mr50.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "Online",
+      "iPhone",
+      "No Authentication"
+    ],
+    "mr": 50.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530415215040855,
+    "gain_pts": 0.03802267323216313
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'Windows PC', '3D Secure')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "Windows PC",
+      "3D Secure"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.953041640332708,
+    "gain_pts": 0.011882862249734671
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'Windows PC', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "Windows PC",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.953041826406398,
+    "gain_pts": 0.018607369001166774
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Online Retail', 'Visa', 'POS', 'Windows PC', 'PIN')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Online Retail",
+      "Visa",
+      "POS",
+      "Windows PC",
+      "PIN"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530419612694268,
+    "gain_pts": 0.013486302874454736
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'Contactless', 'Android Phone', 'PIN')__mr55.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "Contactless",
+      "Android Phone",
+      "PIN"
+    ],
+    "mr": 55.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530420039035454,
+    "gain_pts": 0.004263411867988509
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Mastercard', 'In-App', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Mastercard",
+      "In-App",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530423117890034,
+    "gain_pts": 0.030788545801740952
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'Android Phone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530424964954187,
+    "gain_pts": 0.018470641527379428
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'Android Phone', 'Biometric')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "Biometric"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530425710740518,
+    "gain_pts": 0.007457863304694001
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Restaurants', 'Visa', 'POS', 'Android Phone', 'No Authentication')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Restaurants",
+      "Visa",
+      "POS",
+      "Android Phone",
+      "No Authentication"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530438257352603,
+    "gain_pts": 0.12546612084829434
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Streaming', 'Mastercard', 'Online', 'iPhone', 'OTP')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Streaming",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "OTP"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530442770602897,
+    "gain_pts": 0.04513250294602145
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Streaming', 'Visa', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Streaming",
+      "Visa",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530447093677676,
+    "gain_pts": 0.043230747792666335
+  },
+  {
+    "type": "5way",
+    "name": "5WAY__('Utilities', 'Mastercard', 'Online', 'iPhone', '3D Secure')__mr60.0_vel9.5_amt80.0",
+    "cols": [
+      "merchant_category",
+      "card_type",
+      "channel",
+      "device_type",
+      "auth_method"
+    ],
+    "vals": [
+      "Utilities",
+      "Mastercard",
+      "Online",
+      "iPhone",
+      "3D Secure"
+    ],
+    "mr": 60.0,
+    "vel": 9.5,
+    "amt": 80.0,
+    "n_new": 15,
+    "n_accepted_new": 15,
+    "auc": 0.9530448571577593,
+    "gain_pts": 0.014778999168907347
+  }
+]
