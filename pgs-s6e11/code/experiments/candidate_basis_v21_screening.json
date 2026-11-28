@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Interaction_d3_x_d26",
+    "weight": 0.1,
+    "pooled_auc": 0.953204899548871,
+    "lift_pts": 2.5406827318219527,
+    "mean_fold_auc": 0.9531937366967768,
+    "std_fold_auc": 0.0027885901347786514,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d5_x_d21",
+    "weight": -0.1,
+    "pooled_auc": 0.9531845685433381,
+    "lift_pts": 0.5075821785327506,
+    "mean_fold_auc": 0.9531744999102232,
+    "std_fold_auc": 0.0027885774450292296,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d26_x_d2",
+    "weight": 0.1,
+    "pooled_auc": 0.9531838675041847,
+    "lift_pts": 0.43747826319329164,
+    "mean_fold_auc": 0.9531727244810192,
+    "std_fold_auc": 0.002774529603347504,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Nonlinear_Tanh_d1_x_d26",
+    "weight": -0.03,
+    "pooled_auc": 0.9531834514797084,
+    "lift_pts": 0.3958758155619968,
+    "mean_fold_auc": 0.9531721636791254,
+    "std_fold_auc": 0.0027791040968493056,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Nonlinear_Rectified_d27_d28",
+    "weight": -0.06,
+    "pooled_auc": 0.9531824433008834,
+    "lift_pts": 0.2950579330640579,
+    "mean_fold_auc": 0.9531716928069486,
+    "std_fold_auc": 0.0027959774353987087,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d4_x_d25",
+    "weight": -0.1,
+    "pooled_auc": 0.9531813140560768,
+    "lift_pts": 0.18213345239770362,
+    "mean_fold_auc": 0.9531707534225381,
+    "std_fold_auc": 0.0027834186183727664,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d17_x_d26",
+    "weight": -0.06,
+    "pooled_auc": 0.9531807887739028,
+    "lift_pts": 0.129605234999719,
+    "mean_fold_auc": 0.9531705658548237,
+    "std_fold_auc": 0.0027659894634413994,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d27_x_d28",
+    "weight": -0.1,
+    "pooled_auc": 0.9531804751707494,
+    "lift_pts": 0.09824491966625715,
+    "mean_fold_auc": 0.953170378455052,
+    "std_fold_auc": 0.00277885554545324,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Nonlinear_Power_Scale_d26",
+    "weight": 0.03,
+    "pooled_auc": 0.9531804012136047,
+    "lift_pts": 0.0908492051920895,
+    "mean_fold_auc": 0.9531706283747339,
+    "std_fold_auc": 0.0027912997032846563,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "MegaYak_LGB_TE20_vs_Apex",
+    "weight": 0.01,
+    "pooled_auc": 0.9531801251483637,
+    "lift_pts": 0.06324268109203501,
+    "mean_fold_auc": 0.9531703973102333,
+    "std_fold_auc": 0.002785116842533713,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "MegaYak_GLM_Boost_XGB_vs_Apex",
+    "weight": 0.01,
+    "pooled_auc": 0.9531801225381114,
+    "lift_pts": 0.06298165585727489,
+    "mean_fold_auc": 0.953170208032758,
+    "std_fold_auc": 0.0027819257390779327,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d26_x_d20",
+    "weight": -0.03,
+    "pooled_auc": 0.9531800001048552,
+    "lift_pts": 0.050738330237276585,
+    "mean_fold_auc": 0.9531696659621515,
+    "std_fold_auc": 0.002782966690057124,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d1_x_d25",
+    "weight": -0.03,
+    "pooled_auc": 0.9531799952572438,
+    "lift_pts": 0.050253569106040175,
+    "mean_fold_auc": 0.9531694029088855,
+    "std_fold_auc": 0.0027839161560219675,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_d26_x_d25",
+    "weight": -0.03,
+    "pooled_auc": 0.9531799173225721,
+    "lift_pts": 0.042460101934427286,
+    "mean_fold_auc": 0.9531699909572549,
+    "std_fold_auc": 0.0027791827161585316,
+    "status": "MARGINAL"
+  },
+  {
+    "name": "Interaction_d18_x_d25",
+    "weight": 0.01,
+    "pooled_auc": 0.9531795876850128,
+    "lift_pts": 0.00949634599844984,
+    "mean_fold_auc": 0.9531694660531784,
+    "std_fold_auc": 0.0027819967396597776,
+    "status": "MARGINAL"
+  },
+  {
+    "name": "MegaYak_LM_GPT2_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9531794927215528,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9531693213771826,
+    "std_fold_auc": 0.0027809907363144032,
+    "status": "NO LIFT"
+  }
+]
