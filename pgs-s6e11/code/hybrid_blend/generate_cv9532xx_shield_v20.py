@@ -456,6 +456,43 @@ def main():
     pd.DataFrame({"id": sample_sub["id"].values, "is_fraud": dual20_calib}).to_csv(sub_dual20_path, index=False)
     print(f"✅ Generated Dual-Shield Apex V20 Submission: {sub_dual20_path}")
 
+    # Also generate the Gold-Standard ZALL_21 triad directly:
+    print("\nComputing Gold-Standard ZALL_21+Z3 Manifold directly...")
+    zall21_te = compute_zall_21_z3(test, clean_te)
+    print(f"  ZALL_21+Z3 Test Coverage : {zall21_te.sum():,} ({zall21_te.mean():.2%})")
+
+    # 4. Sovereign Shield V20 (ZALL_21)
+    sub_shield_v20_zall21 = apply_rank_preserving_manifold(r_shield_test, zall21_te)
+    sub_shield_z21_path = SUB_DIR / f"sovereign_{cv_tag}_shield_v20_zall21_submission.csv"
+    pd.DataFrame({"id": sample_sub["id"].values, "is_fraud": sub_shield_v20_zall21}).to_csv(sub_shield_z21_path, index=False)
+    print(f"✅ Generated Shield V20 (ZALL_21) Submission: {sub_shield_z21_path}")
+
+    # 5. Sovereign Apex V20 (ZALL_21)
+    m_shield20_z21 = L(sub_shield_v20_zall21)
+    m_ensemble_z21 = (0.13 * m_cb + 0.09 * m_exp6 + 0.09 * m_exp7 + 
+                      0.09 * m_tabm + 0.07 * m_exp9 + 0.06 * m_pseudo + 
+                      0.08 * m_yk + 0.08 * m_bizzi_lgb4 + 0.06 * m_bizzi_glm + 
+                      0.06 * m_lgb_l2 + 0.06 * m_ebm_dig + 0.05 * L(test_realmlp_rawdig) + 
+                      0.08 * m_shield20_z21)
+    median_z21 = np.array([np.median(m_ensemble_z21[band == i]) for i in range(n_bands)])
+    within_band_z21 = m_ensemble_z21 - np.interp(percentile, centers, median_z21)
+    cand_logit_z21 = score + weight * np.clip(within_band_z21, -clip_val, clip_val)
+    apex_v20_zall21 = apply_rank_preserving_manifold(cand_logit_z21, zall21_te)
+
+    sub_apex20_z21_path = SUB_DIR / "sovereign_step_ab_riskband_zall21_pseudo_apex_v20_submission.csv"
+    pd.DataFrame({"id": sample_sub["id"].values, "is_fraud": apex_v20_zall21}).to_csv(sub_apex20_z21_path, index=False)
+    print(f"✅ Generated Apex V20 (ZALL_21) Submission: {sub_apex20_z21_path}")
+
+    # 6. Sovereign Dual-Shield Apex V20 (ZALL_21)
+    z_apex20_z21 = rl_asym_fixed(apex_v20_zall21, alpha=alpha)
+    z_shield20_z21 = rl_asym_fixed(sub_shield_v20_zall21, alpha=alpha)
+    z_dual20_z21 = (1.0 - w_shield) * z_apex20_z21 + w_shield * z_shield20_z21
+    dual20_z21_calib = apply_rank_preserving_manifold(z_dual20_z21, zall21_te)
+
+    sub_dual20_z21_path = SUB_DIR / "sovereign_power_scaled_quad_apex_v20_zall21_submission.csv"
+    pd.DataFrame({"id": sample_sub["id"].values, "is_fraud": dual20_z21_calib}).to_csv(sub_dual20_z21_path, index=False)
+    print(f"✅ Generated Dual-Shield Apex V20 (ZALL_21) Submission: {sub_dual20_z21_path}")
+
     # Rank correlation checks against V19
     print("\n--- Rank Correlation Checks Against V19 ---")
     sub_shield_v19 = pd.read_csv(SUB_DIR / "sovereign_cv953148_shield_v19_submission.csv")["is_fraud"].values
