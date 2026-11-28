@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Interaction_d1_x_d26",
+    "best_w": -0.05,
+    "lift_pts": 0.9494854406155717,
+    "new_auc": 0.953193977508018,
+    "mean_fold": 0.9531829664423057,
+    "pr_auc": 0.5434418047246274
+  },
+  {
+    "name": "Interaction_d2_x_d25",
+    "best_w": -0.05,
+    "lift_pts": 0.3274872087954961,
+    "new_auc": 0.9531877575256998,
+    "mean_fold": 0.9531785711520051,
+    "pr_auc": 0.5434464986791884
+  },
+  {
+    "name": "MegaYak_GLM_Cnt_vs_Apex",
+    "best_w": -0.035,
+    "lift_pts": 0.21128126826974736,
+    "new_auc": 0.9531865954662946,
+    "mean_fold": 0.9531752191723312,
+    "pr_auc": 0.5435207865987827
+  },
+  {
+    "name": "Interaction_d20_x_d21",
+    "best_w": 0.05,
+    "lift_pts": 0.18563864818688103,
+    "new_auc": 0.9531863390400938,
+    "mean_fold": 0.9531759163923225,
+    "pr_auc": 0.5434555682367418
+  },
+  {
+    "name": "TabPFN_v6_gb_lgb_vs_Apex",
+    "best_w": 0.035,
+    "lift_pts": 0.14868493535269423,
+    "new_auc": 0.9531859695029654,
+    "mean_fold": 0.9531761514543181,
+    "pr_auc": 0.5434386428517686
+  },
+  {
+    "name": "Interaction_d17_x_d26",
+    "best_w": -0.05,
+    "lift_pts": 0.145739079326912,
+    "new_auc": 0.9531859400444052,
+    "mean_fold": 0.9531754849014125,
+    "pr_auc": 0.5434459270675264
+  },
+  {
+    "name": "MegaYak_LGB_TE20_vs_Apex",
+    "best_w": 0.02,
+    "lift_pts": 0.03961368409965971,
+    "new_auc": 0.9531848787904529,
+    "mean_fold": 0.9531760322246725,
+    "pr_auc": 0.5434224083762865
+  },
+  {
+    "name": "Interaction_d19_x_d26",
+    "best_w": -0.02,
+    "lift_pts": 0.02872520362684483,
+    "new_auc": 0.9531847699056482,
+    "mean_fold": 0.9531744095230433,
+    "pr_auc": 0.5434473385721754
+  },
+  {
+    "name": "MegaYak_GPT2_LM_vs_Apex",
+    "best_w": -0.01,
+    "lift_pts": 0.008626261949196135,
+    "new_auc": 0.9531845689162314,
+    "mean_fold": 0.9531741731935327,
+    "pr_auc": 0.5434201757850461
+  },
+  {
+    "name": "Interaction_d25_x_d26",
+    "best_w": -0.01,
+    "lift_pts": 0.00430070119517012,
+    "new_auc": 0.9531845256606238,
+    "mean_fold": 0.9531741535626281,
+    "pr_auc": 0.5434497142374499
+  },
+  {
+    "name": "MegaYak_CatBoost_vs_XGB_GLM",
+    "best_w": 0.0,
+    "lift_pts": 0.0,
+    "new_auc": 0.9531844826536119,
+    "mean_fold": 0.9531743040848436,
+    "pr_auc": 0.5434479901151754
+  },
+  {
+    "name": "TabPFN_v6_glm10_vs_Apex",
+    "best_w": 0.0,
+    "lift_pts": 0.0,
+    "new_auc": 0.9531844826536119,
+    "mean_fold": 0.9531743040848436,
+    "pr_auc": 0.5434479901151754
+  },
+  {
+    "name": "TabPFN_v4_xgb_tuned_vs_Apex",
+    "best_w": 0.0,
+    "lift_pts": 0.0,
+    "new_auc": 0.9531844826536119,
+    "mean_fold": 0.9531743040848436,
+    "pr_auc": 0.5434479901151754
+  },
+  {
+    "name": "TabPFN_v4_cat_tuned_vs_Apex",
+    "best_w": 0.0,
+    "lift_pts": 0.0,
+    "new_auc": 0.9531844826536119,
+    "mean_fold": 0.9531743040848436,
+    "pr_auc": 0.5434479901151754
+  },
+  {
+    "name": "Interaction_d23_x_d24",
+    "best_w": 0.0,
+    "lift_pts": 0.0,
+    "new_auc": 0.9531844826536119,
+    "mean_fold": 0.9531743040848436,
+    "pr_auc": 0.5434479901151754
+  }
+]
