@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Candidate_Cartoonist_XGB_vs_Apex",
+    "weight": -0.1,
+    "pooled_auc": 0.9532735660853519,
+    "lift_pts": 3.975600496841647,
+    "mean_fold_auc": 0.9532484659781699,
+    "std_fold_auc": 0.0027801052728799853,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Candidate_Calibrated_OOF_vs_Apex",
+    "weight": -0.1,
+    "pooled_auc": 0.9532608169922798,
+    "lift_pts": 2.700691189638782,
+    "mean_fold_auc": 0.9532256185445422,
+    "std_fold_auc": 0.0027686109986679907,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Candidate_Monya_LM_vs_Apex",
+    "weight": 0.06,
+    "pooled_auc": 0.9532544483498857,
+    "lift_pts": 2.06382695022711,
+    "mean_fold_auc": 0.9532471238673633,
+    "std_fold_auc": 0.0028113151500107026,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_MonyaLM_x_TabM_d1",
+    "weight": 0.1,
+    "pooled_auc": 0.9532457420402295,
+    "lift_pts": 1.193195984605655,
+    "mean_fold_auc": 0.9532348770806476,
+    "std_fold_auc": 0.002757389576766471,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_DavutKursun_x_TabPFN_d26",
+    "weight": 0.1,
+    "pooled_auc": 0.9532387645875917,
+    "lift_pts": 0.4954507208276837,
+    "mean_fold_auc": 0.9532264235879403,
+    "std_fold_auc": 0.002786668196426196,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Candidate_DavutKursun_XGB_vs_Apex",
+    "weight": -0.03,
+    "pooled_auc": 0.9532377511882624,
+    "lift_pts": 0.39411078789353127,
+    "mean_fold_auc": 0.953224257139014,
+    "std_fold_auc": 0.0027846612510434667,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_Calibrated_x_TabPFN_d26",
+    "weight": 0.1,
+    "pooled_auc": 0.9532368397130652,
+    "lift_pts": 0.3029632681728067,
+    "mean_fold_auc": 0.9532243177368187,
+    "std_fold_auc": 0.002785447485388751,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_MonyaLM_x_TabPFN_d26",
+    "weight": -0.06,
+    "pooled_auc": 0.9532356631108264,
+    "lift_pts": 0.18530304429775768,
+    "mean_fold_auc": 0.9532236543669278,
+    "std_fold_auc": 0.0027838350217606086,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Nonlinear_Tanh_MonyaLM_x_d26",
+    "weight": -0.03,
+    "pooled_auc": 0.9532355964872473,
+    "lift_pts": 0.17864068638795416,
+    "mean_fold_auc": 0.9532236512845786,
+    "std_fold_auc": 0.002783885933576479,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Nonlinear_Rectified_MonyaLM_DavutKursun",
+    "weight": -0.01,
+    "pooled_auc": 0.95323535460388,
+    "lift_pts": 0.15445234965438814,
+    "mean_fold_auc": 0.9532228710227028,
+    "std_fold_auc": 0.002782623500607212,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_MonyaLM_x_RealMLP_BPE_d5",
+    "weight": 0.03,
+    "pooled_auc": 0.9532342048499493,
+    "lift_pts": 0.03947695658146344,
+    "mean_fold_auc": 0.9532223905963031,
+    "std_fold_auc": 0.0027867013031338847,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_DavutKursun_x_ResNet_d2",
+    "weight": 0.06,
+    "pooled_auc": 0.9532341653232734,
+    "lift_pts": 0.035524288999333464,
+    "mean_fold_auc": 0.9532215418766748,
+    "std_fold_auc": 0.002785572909036537,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_GBDiversity_d3_x_RawDig_d25",
+    "weight": 0.01,
+    "pooled_auc": 0.9532338167924604,
+    "lift_pts": 0.0006712077005310846,
+    "mean_fold_auc": 0.9532219058409233,
+    "std_fold_auc": 0.0027851548713879715,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Candidate_TabPFN_V6_GLM10_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9532338100803834,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9532219506428931,
+    "std_fold_auc": 0.002785929769259868,
+    "status": "FLAT/NEGATIVE \u274c"
+  },
+  {
+    "name": "Candidate_MegaYak_LM_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9532338100803834,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9532219506428931,
+    "std_fold_auc": 0.002785929769259868,
+    "status": "FLAT/NEGATIVE \u274c"
+  },
+  {
+    "name": "Candidate_Weni_Cat_D3_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9532338100803834,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9532219506428931,
+    "std_fold_auc": 0.002785929769259868,
+    "status": "FLAT/NEGATIVE \u274c"
+  },
+  {
+    "name": "Candidate_Weni_Cat_D5_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9532338100803834,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9532219506428931,
+    "std_fold_auc": 0.002785929769259868,
+    "status": "FLAT/NEGATIVE \u274c"
+  },
+  {
+    "name": "Interaction_LGB_d4_x_TabPFN_d26",
+    "weight": 0.0,
+    "pooled_auc": 0.9532338100803834,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.9532219506428931,
+    "std_fold_auc": 0.002785929769259868,
+    "status": "FLAT/NEGATIVE \u274c"
+  }
+]
