@@ -1,0 +1,87 @@
+{
+  "Wide_LM_Stack_vs_Apex": {
+    "best_auc": 0.9534255050107601,
+    "best_w": -0.02,
+    "lift_pts": 0.14034455817490965
+  },
+  "TabPFN_100k_vs_Apex": {
+    "best_auc": 0.953422687181397,
+    "best_w": -0.02,
+    "lift_pts": -0.14143837813174187
+  },
+  "TabPFN_V4_XGB_vs_Apex": {
+    "best_auc": 0.9534229387599868,
+    "best_w": 0.02,
+    "lift_pts": -0.11628051914680526
+  },
+  "TabPFN_V4_CAT_vs_Apex": {
+    "best_auc": 0.9534253031512592,
+    "best_w": 0.02,
+    "lift_pts": 0.12015860808567425
+  },
+  "TabPFN_V6_GLM10_vs_Apex": {
+    "best_auc": 0.9534218706696597,
+    "best_w": 0.02,
+    "lift_pts": -0.2230895518651188
+  },
+  "Weni_BPE_CAT_d3_vs_Apex": {
+    "best_auc": 0.9534231756714454,
+    "best_w": 0.02,
+    "lift_pts": -0.09258937329059691
+  },
+  "Weni_BPE_LGB_l4_vs_Apex": {
+    "best_auc": 0.9534254487038919,
+    "best_w": 0.02,
+    "lift_pts": 0.1347138713581053
+  },
+  "Interaction_WideLM_x_TabPFN": {
+    "best_auc": 0.9534248636345133,
+    "best_w": -0.05,
+    "lift_pts": 0.0762069334969695
+  },
+  "Interaction_WideLM_x_SupportDist": {
+    "best_auc": 0.9534257124636585,
+    "best_w": 0.15,
+    "lift_pts": 0.161089848016438
+  },
+  "Interaction_WideLM_x_TabM": {
+    "best_auc": 0.9534282296168315,
+    "best_w": -0.1,
+    "lift_pts": 0.412805165317387
+  },
+  "Interaction_LM7_x_TabPFN_XGB": {
+    "best_auc": 0.953424943433651,
+    "best_w": 0.02,
+    "lift_pts": 0.08418684727118375
+  },
+  "Interaction_LM7_x_BPE_CAT3": {
+    "best_auc": 0.9534323428770557,
+    "best_w": 0.1,
+    "lift_pts": 0.82413118773772
+  },
+  "Interaction_SupportDist_x_TabPFN_XGB": {
+    "best_auc": 0.9534245538845896,
+    "best_w": 0.05,
+    "lift_pts": 0.04523194112593387
+  },
+  "UpperTail_Gate_x_LM7": {
+    "best_auc": 0.9534136129504829,
+    "best_w": 0.02,
+    "lift_pts": -1.0488614695436382
+  },
+  "UpperTail_Gate_x_SupportDist": {
+    "best_auc": 0.9534266818615942,
+    "best_w": 0.02,
+    "lift_pts": 0.2580296415866101
+  },
+  "MidBattleground_Gate_x_TabM_Dual": {
+    "best_auc": 0.9534243721613196,
+    "best_w": -0.02,
+    "lift_pts": 0.02705961412718949
+  },
+  "MidBattleground_Gate_x_TabPFN": {
+    "best_auc": 0.9534247760046192,
+    "best_w": 0.02,
+    "lift_pts": 0.06744394408508825
+  }
+}
