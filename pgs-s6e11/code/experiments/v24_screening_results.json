@@ -1,0 +1,67 @@
+{
+  "RealMLP_AllCat_vs_Apex": {
+    "best_auc": 0.9533672328713012,
+    "best_w": -0.02,
+    "lift_pts": -0.2341644789183306
+  },
+  "LM7_GPT2_vs_Apex": {
+    "best_auc": 0.9533769763211517,
+    "best_w": 0.02,
+    "lift_pts": 0.7401805061313382
+  },
+  "MegaYak_LM_vs_Apex": {
+    "best_auc": 0.9533682311063083,
+    "best_w": -0.02,
+    "lift_pts": -0.13434097820841373
+  },
+  "EBM_DigLead_vs_Apex": {
+    "best_auc": 0.9533679749287028,
+    "best_w": -0.02,
+    "lift_pts": -0.15995873875462863
+  },
+  "XGB_TE_d2_vs_Apex": {
+    "best_auc": 0.9533677250902814,
+    "best_w": -0.02,
+    "lift_pts": -0.18494258089418736
+  },
+  "GLM_DL_Bag_vs_Apex": {
+    "best_auc": 0.9533655862993748,
+    "best_w": 0.02,
+    "lift_pts": -0.39882167155447235
+  },
+  "LGB_DigLead_Bag5_vs_Apex": {
+    "best_auc": 0.9533694907394255,
+    "best_w": -0.02,
+    "lift_pts": -0.008377666493863956
+  },
+  "Interaction_LM7_x_TabM": {
+    "best_auc": 0.9533695932850463,
+    "best_w": -0.02,
+    "lift_pts": 0.0018768955944992172
+  },
+  "Interaction_LM7_x_TabPFN": {
+    "best_auc": 0.9533702805271527,
+    "best_w": 0.02,
+    "lift_pts": 0.07060110622791882
+  },
+  "Interaction_RealMLP_x_TabM": {
+    "best_auc": 0.9533739622256853,
+    "best_w": -0.05,
+    "lift_pts": 0.43877095948774425
+  },
+  "Interaction_SupportDist_x_LM7": {
+    "best_auc": 0.9533746492191961,
+    "best_w": -0.15,
+    "lift_pts": 0.5074703105734102
+  },
+  "Interaction_SupportDist_x_RealMLP": {
+    "best_auc": 0.9533697675504531,
+    "best_w": -0.05,
+    "lift_pts": 0.019303436271655983
+  },
+  "Interaction_LM7_x_RealMLP": {
+    "best_auc": 0.9533700590286118,
+    "best_w": -0.02,
+    "lift_pts": 0.04845125214369972
+  }
+}
