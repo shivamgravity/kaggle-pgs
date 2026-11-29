@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Candidate_Calibrated_OOF_vs_Apex",
+    "weight": -0.1,
+    "pooled_auc": 0.9533400260886675,
+    "lift_pts": 3.3533163802390575,
+    "mean_fold_auc": 0.9532941295704042,
+    "std_fold_auc": 0.002758917480812989,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_Calibrated_x_TabPFN_d26",
+    "weight": 0.1,
+    "pooled_auc": 0.9533092155421727,
+    "lift_pts": 0.272261730760448,
+    "mean_fold_auc": 0.9532898298088158,
+    "std_fold_auc": 0.002781536297999234,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_SupportDist_x_MonyaLM",
+    "weight": -0.1,
+    "pooled_auc": 0.9533091345000578,
+    "lift_pts": 0.2641575192696699,
+    "mean_fold_auc": 0.9532906257221372,
+    "std_fold_auc": 0.0027855427059301024,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Interaction_MonyaLM_x_TabPFN_d26",
+    "weight": -0.06,
+    "pooled_auc": 0.9533087263063383,
+    "lift_pts": 0.22333814732045099,
+    "mean_fold_auc": 0.9532900521179893,
+    "std_fold_auc": 0.0027788517565771557,
+    "status": "WINNER \ud83c\udfc6"
+  },
+  {
+    "name": "Geometric_Support_Distance",
+    "weight": 0.1,
+    "pooled_auc": 0.9533082178043566,
+    "lift_pts": 0.1724879491460385,
+    "mean_fold_auc": 0.9532894004135499,
+    "std_fold_auc": 0.002786671712220364,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Geometric_Tanh_Support_Distance",
+    "weight": 0.1,
+    "pooled_auc": 0.9533079862377001,
+    "lift_pts": 0.14933128349436942,
+    "mean_fold_auc": 0.9532892655033095,
+    "std_fold_auc": 0.0027890167450096504,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_SupportDist_x_DavutKursun_d40",
+    "weight": 0.1,
+    "pooled_auc": 0.9533078287524859,
+    "lift_pts": 0.13358276207409148,
+    "mean_fold_auc": 0.9532879345502814,
+    "std_fold_auc": 0.0027814026641605678,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_SupportDist_x_EBM_d21",
+    "weight": 0.1,
+    "pooled_auc": 0.9533077460945008,
+    "lift_pts": 0.12531696356177235,
+    "mean_fold_auc": 0.9532881716655475,
+    "std_fold_auc": 0.0027778228098407384,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_SupportDist_x_TabPFN_d26",
+    "weight": 0.06,
+    "pooled_auc": 0.9533068726544065,
+    "lift_pts": 0.0379729541366558,
+    "mean_fold_auc": 0.9532873627523495,
+    "std_fold_auc": 0.0027790498731278487,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Nonlinear_Support_Agreement_Penalty",
+    "weight": -0.1,
+    "pooled_auc": 0.9533066873265025,
+    "lift_pts": 0.019440163734341098,
+    "mean_fold_auc": 0.9532878686267949,
+    "std_fold_auc": 0.002781584194806819,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Candidate_MegaYak_LM_vs_Apex",
+    "weight": -0.01,
+    "pooled_auc": 0.953306605662899,
+    "lift_pts": 0.011273803390832171,
+    "mean_fold_auc": 0.9532873015908414,
+    "std_fold_auc": 0.0027777341489649532,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Interaction_SupportDist_x_TabM_d1",
+    "weight": 0.03,
+    "pooled_auc": 0.9533065248693797,
+    "lift_pts": 0.0031944514589099526,
+    "mean_fold_auc": 0.9532876886633833,
+    "std_fold_auc": 0.002779178568306866,
+    "status": "POSITIVE \u2705"
+  },
+  {
+    "name": "Candidate_Weni_Cat_D3_vs_Apex",
+    "weight": 0.0,
+    "pooled_auc": 0.9533064929248651,
+    "lift_pts": 0.0,
+    "mean_fold_auc": 0.953287633097713,
+    "std_fold_auc": 0.002781404099313134,
+    "status": "FLAT/NEGATIVE \u274c"
+  }
+]
