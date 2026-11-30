@@ -43,7 +43,7 @@ To balance public leaderboard performance with private test shakeup resilience a
 1. **Selection 1 (Summit Champion / Public Leaderboard Anchor)**:
    - **File**: `sovereign_dual_shield_sota_apex_v25_zall21_submission.csv` (or `sovereign_dual_shield_sota_apex_v24_zall21_submission.csv`)
    - **Kaggle Submission Ref**: `59118550` (V25) / `59117777` (V24)
-   - **Public LB**: **`0.95807`** 🏆 (Top Tier Global Summit Record, Rank 45 / 3,591 — Top 1.25% globally!)
+   - **Public LB**: **`0.95807`** 🏆 (Top Tier Global Summit Record, Live Rank 73 / 3,734 — Top 1.95% globally!)
    - **5-Fold Local CV**: **`0.953469`** (from Shield V25 57D hedge)
    - **Role**: Anchors on the top SOTA public signal (Areeb Ali 0.95799 benchmark) while injecting our 57D continuous Shield V25 basis as a 5% asymmetric power-scaled hedge ($\alpha=1.6972$) calibrated under the Gold-Standard ZALL_21 zero-fraud manifold (33,990 clean test accounts). Modifies 299,696 ranks in logit space.
 
