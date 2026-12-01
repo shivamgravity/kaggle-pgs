@@ -29,7 +29,7 @@ kaggle-pgs/
 
 | Competition | Folder | Public LB | Private LB | Private Rank | Evaluation Metric |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| *Playground S6E12* | [`pgs-s6e12/`](./pgs-s6e12/) | `0.83701` | `NaN` | `NaN` | AUC-ROC |
+| *Playground S6E12* | [`pgs-s6e12/`](./pgs-s6e12/) | **`0.83760`** | `NaN` | `NaN` | AUC-ROC |
 | *Playground S6E11* | [`pgs-s6e11/`](./pgs-s6e11/) | **0.95826** | 0.94446 *(0.94924 best)* | 2115 | AUC-ROC |
 | *Playground S6E10* | [`pgs-s6e10/`](./pgs-s6e10/) | 0.95698 | 0.95795 | 3332 | AUC-ROC |
 | *Playground S6E9* | [`pgs-s6e9/`](./pgs-s6e9/)| 0.94205 | 0.94141 | 1876 | AUC-ROC |
