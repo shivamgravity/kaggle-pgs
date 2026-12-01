@@ -43,7 +43,7 @@ The dataset is synthetically generated from patterns inspired by the [*Employee 
 
 ## 🛡️ S6E12 Strategy & Guardrails (Informed by S6E11 Post-Mortem)
 
-Applying the lessons from [private_lb_shakeup_postmortem.md](../learnings/pgs-s6e11/private_lb_shakeup_postmortem.md):
+Applying the lessons from [private_lb_shakeup_postmortem.md](../learnings/pgs-s6e11/private_lb_shakeup_postmortem.md) and tracking ongoing S6E12 findings in [day1_learnings_and_playbook.md](../learnings/pgs-s6e12/day1_learnings_and_playbook.md):
 
 1. **Strict Nested-CV Discipline:** All target encodings, spline/binning transforms, feature selection, and meta-learners are fit strictly inside CV folds.
 2. **No Full-Train Hard Rank Clamping:** Zero-target subgroup masks mined on full `train` labels are permanently banned; any structural signal goes in as a feature or soft regularized prior.
