@@ -36,7 +36,42 @@ To prevent data leakage and provide consistent out-of-fold (OOF) evaluation that
 
 ---
 
-## 🎯 Endgame Strategic Selection Protocol (Deadline: Nov 30, 2026)
+## 🏁 Final Competition Results & Post-Mortem (Closed Nov 30, 2026)
+
+- **Official Private Rank:** **2,115 / 3,768** teams (`playground-series-s6e11`)
+- **Leaderboard Context:** Private LB #1 (`Millky`) finished at **`0.95019`** (#10 at **`0.94975`**) — a heavy ~0.008–0.014 drop from Public LB (~0.958+) across the board.
+
+### Final Selected Submissions
+
+| Selection | File | Kaggle Ref | 5-Fold OOF CV | Public LB | Private LB | Notes |
+|:---|:---|:---:|:---:|:---:|:---:|:---|
+| **Selection 1 (Public Anchor)** | `sovereign_tri_summit_apex_v26_zall22_submission.csv` | `59170055` | `0.953766` | **`0.95826`** | **`0.94446`** | 50% Areeb99 + 45% Dennis V82 + 5% Shield V26 under ZALL_22 manifold (46,584 clamped test rows). |
+| **Selection 2 (CV Anchor)** | `sovereign_cv953766_shield_v26_zall22_submission.csv` | `59169976` | `0.953766` | `0.95422` | **`0.94419`** | Standalone 57D Shield V26 under ZALL_22 manifold. |
+
+### Top Unselected Private LB Submissions (Our True Generalization Peak)
+
+| Submission | Kaggle Ref | 5-Fold OOF CV | Public LB | Private LB | Gap to #1 (`0.95019`) |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| **`grand_champion_meta_stack_submission.csv`** | `58460058` | `0.951902` | `0.95240` | **`0.94924`** | `-0.00095` |
+| **`gpt2_gbdt_resnet_hybrid_submission.csv`** | `58459063` | `0.951631` | `0.95218` | **`0.94911`** | `-0.00108` |
+| **`sovereign_6pillar_dual_gpt2_guardrail_submission.csv`** | `58663067` | — | `0.95203` | **`0.94904`** | `-0.00115` |
+| **`gpt2_gbdt_resnet_plus_raw_submission.csv`** | `58459129` | — | `0.95215` | **`0.94904`** | `-0.00115` |
+| **`sovereign_6pillar_sota_guardrail_submission.csv`** | `58628341` | — | `0.95197` | **`0.94896`** | `-0.00123` |
+
+### Key Post-Mortem Takeaways (Why Private LB Shook Down)
+
+1. **In-Sample Target Leakage in Zero-Fraud Manifolds (`ZALL`):** Rules in `ZALL_21`/`ZALL_22`/`ZALL_23` were mined by checking `fraud == 0` across all 700k training rows (`screen_3way_manifold.py`, etc.), guaranteeing zero false negatives on 5-fold CV by construction. In the unseen test set, `ZALL_22` forced **46,584 rows (15.53%)** strictly into the bottom rank `[0, 0.1553]`—including **3,414 rows** where `grand_champion_meta_stack` predicted $>0.50$ fraud probability (and **15,283 rows** $>0.20$). Any true fraud inside those cells incurs a catastrophic rank-0 AUC penalty on the 80% private split.
+2. **Monotonic Private LB Decay with Manifold Expansion:**
+   - Unmasked 52-model stack (`grand_champion_meta_stack`): **`0.94924`** Private LB
+   - `ZALL_6` (`Shield V2`, `58716614`): **`0.94842`** Private LB
+   - `ZALL_21` (`Shield V24`, `59117762` / `V25`, `59118515`): **`0.94643`** → **`0.94515`** Private LB
+   - `ZALL_22` (`Shield V26`, `59169976`): **`0.94419`** Private LB
+   - `ZALL_23` (`Shield V27`, `59170724`): **`0.93559`** Private LB
+3. **Pooled-OOF High-Dimensional Overfitting:** `optimize_57d_shield_v26_engine.py` tuned 59 continuous parameters (57 basis weights + sigmoid gate $r_0, k$) directly on pooled OOF via Nelder-Mead without nested out-of-fold evaluation, while also folding in public-LB-tuned external blends. By contrast, simple regularized meta-stacking (`grand_champion_meta_stack`, Ridge LR $C=0.005$ on 52 models) generalized within `0.00095` of 1st place.
+
+---
+
+## 🎯 Endgame Strategic Selection Protocol (Historical Pre-Close Plan)
 
 To balance public leaderboard performance with private test shakeup resilience across the 80% private split, our final 2-submission selection is strictly structured:
 
@@ -62,13 +97,13 @@ To balance public leaderboard performance with private test shakeup resilience a
 
 ### 👑 Sovereign Apex V26/V25/V24/V23/V22/V21 & Sovereign Summit Peak CV Shield V26/V25/V24/V23/V22/V21 (All-Time Records)
 
-| Model Pipeline | 5-Fold OOF CV | Mean Fold CV | Public LB | Kaggle Ref | Notes |
-|:---|:---:|:---:|:---:|:---:|:---|
-| **Sovereign Dual-Shield SOTA Apex V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95826`** | [59169887](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🏆 **ALL-TIME HISTORIC PUBLIC SUMMIT RECORD (0.95826)! Rank 46 / 3,736 (Top 1.23%)!** Convex fusion of 95% SOTA 0.95799 public benchmark + 5% Sovereign Shield V26 (57D continuous basis, all-time peak `0.953766` CV) in asymmetric power-scaled logit-rank space ($\alpha=1.6972$) with Unified Gold-Standard ZALL_22 calibration (46,584 clean test accounts). Modifies 299,716 ranks! |
-| **Sovereign Tri-Summit Apex V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95826`** | [59170055](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🏆 **ALL-TIME HISTORIC PUBLIC SUMMIT RECORD (0.95826)!** Convex fusion of 50% Areeb99 + 45% Dennis V82 + 5% Shield V26 hedge under Unified Gold ZALL_22 manifold. Solidifies multi-summit stability. |
-| **Sovereign Summit Peak CV Shield V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95422`** | [59169976](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🛡️ **ALL-TIME 5-FOLD CV RECORD (0.953766, Mean Fold: 0.953681, Fold 2: 0.958287, +29.71 pts vs V25)!** 100% leak-free, 57-dimensional architectural basis, power exponent ($\alpha=1.6972$), and sigmoid gating under Unified Gold-Standard ZALL_22 manifold (109,016 train accounts, 15.57% coverage, 46,584 test accounts, 0 frauds across all 5 folds). Delivers +29.71 pts local CV leap and +20 pts on Public LB! |
-| **Sovereign Dual-Shield SOTA Apex V27 (ZALL_23 Exploration)** | `0.954792` | `0.954712` | `0.95175` | [59170650](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🔬 Continuous 3-way quantile cut expansion (67,661 test accounts). Proved empirical boundary: continuous cuts overfit train zero-counts ($p \cdot N \approx 0.5$ Poisson variance) and incur rank penalties on unobserved test splits. Re-confirms ZALL_22 as the true invariant Pareto boundary. |
-| **Sovereign Shield Fortress V27 (ZALL_23 Exploration)** | `0.954792` | `0.954712` | `0.94837` | [59170724](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🔬 Standalone 57D engine under 3-way quantile expansion. Verified that discrete-only interaction manifold (ZALL_22) is required for rank invariance. |
+| Model Pipeline | 5-Fold OOF CV | Mean Fold CV | Public LB | Private LB | Kaggle Ref | Notes |
+|:---|:---:|:---:|:---:|:---:|:---:|:---|
+| **Sovereign Dual-Shield SOTA Apex V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95826`** | `0.94454` | [59169887](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🏆 **Public Summit Record (0.95826)!** Convex fusion of 95% SOTA 0.95799 public benchmark + 5% Sovereign Shield V26 in asymmetric power-scaled logit-rank space ($\alpha=1.6972$) with ZALL_22 calibration (46,584 clamped test accounts). |
+| **Sovereign Tri-Summit Apex V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95826`** | `0.94446` | [59170055](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🏆 **Selected Public Anchor.** Convex fusion of 50% Areeb99 + 45% Dennis V82 + 5% Shield V26 hedge under ZALL_22 manifold. |
+| **Sovereign Summit Peak CV Shield V26 (ZALL_22)** | **`0.953766`** | **`0.953681`** | **`0.95422`** | `0.94419` | [59169976](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🛡️ **Selected CV Anchor.** 57D continuous basis + sigmoid gating under ZALL_22 manifold (109,016 train accounts, 46,584 test accounts). |
+| **Sovereign Dual-Shield SOTA Apex V27 (ZALL_23 Exploration)** | `0.954792` | `0.954712` | `0.95175` | `0.93580` | [59170650](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🔬 Continuous 3-way quantile cut expansion (67,661 test accounts). Confirmed severe overfitting on both Public and Private LB. |
+| **Sovereign Shield Fortress V27 (ZALL_23 Exploration)** | `0.954792` | `0.954712` | `0.94837` | `0.93559` | [59170724](https://www.kaggle.com/competitions/playground-series-s6e11/submissions) | 🔬 Standalone 57D engine under 3-way quantile expansion. Confirmed ZALL over-filtering penalty. |
 
 | Model Pipeline | 5-Fold OOF CV | Mean Fold CV | Public LB | Kaggle Ref | Notes |
 |:---|:---:|:---:|:---:|:---:|:---|
