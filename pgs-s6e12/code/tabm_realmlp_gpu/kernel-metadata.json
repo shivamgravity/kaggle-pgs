@@ -1,0 +1,17 @@
+{
+  "id": "shivamgravity/pgs-s6e12-tabm-realmlp-gpu",
+  "title": "pgs-s6e12-tabm-realmlp-gpu",
+  "code_file": "model.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e12"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

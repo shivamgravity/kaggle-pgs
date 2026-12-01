@@ -9,6 +9,7 @@
 3. **Clean Stacking & Memory:** Use 3-fold inner nested GAM margins (zero leakage), prefer non-negative `Nested Simplex` (`0.836394`) / strong Ridge (`C <= 0.05`), and use `SplineTransformer(..., sparse_output=True)` to fit in 5.9 GB RAM.
 
 ## Next Queue
-- `max_bin=512/1024` on residual trees
-- Kaggle GPU Neural diversity (`TabM` / `RealMLP` / `ResNet`) + `CatBoost`
-- CV-gated test of `employee_attrition_hr_2026.csv` (`5,000` rows) & pairwise `Spline-GAM`
+- `max_bin=512/1024`: **tested on Fold 0 — no gain** (`0.836388`/`0.836424` vs `0.836425` default `255`).
+- `+5k Orig` (`employee_attrition_hr_2026.csv`): **lifted Fold 0 `Std LGBM7` (`0.835982 → 0.836027`)** — validate on full 5-fold CV.
+- Run Kaggle GPU notebooks: `code/tabm_realmlp_gpu/` (`TabM-D` + `RealMLP-TD`) and `code/catboost_gpu/` (`ResCB4/5` + `StdCB6`).
+- Test **Pairwise `Spline-GAM`** (`0.833590` Fold 0 vs `0.833071` 1D) as Stage 1 margin.

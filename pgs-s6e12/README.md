@@ -75,3 +75,8 @@ Applying the lessons from [private_lb_shakeup_postmortem.md](../learnings/pgs-s6
 ### Key Empirical Ablation Findings (Fold 0)
 - **Preventing Feature Dilution & Categorical Overfitting:** Adding 40+ engineered ratios + high-cardinality pair categoricals dropped Fold 0 AUC (`0.835730` → `0.834422`), and even 8 clean ratios hurt (`0.835840` → `0.835703`). By contrast, smoothing `job_role` splits (`cat_smooth=50, min_data_per_group=500`) and reducing `num_leaves` (`31 → 15 → 7`) lifted Fold 0 from `0.835464` → `0.836061`.
 - **Spline-GAM Residual Boosting Sweet Spot:** Offloading smooth 1D curves into `Spline-GAM` (`0.833026`) lets shallow interaction trees (`num_leaves=4` / `max_depth=2..3`) focus purely on 2-way/3-way thresholds (`0.836331` single-model OOF AUC).
+- **`max_bin` vs. Original Data:** `max_bin=512/1024` (`0.836388`/`0.836424`) gave no lift over `255` (`0.836425`), whereas appending the 5k-row `employee_attrition_hr_2026.csv` lifted `Std LGBM7` Fold 0 (`0.835982` → **`0.836027`**).
+
+### Kaggle GPU Experiment Notebooks (Ready to Push)
+- [`code/tabm_realmlp_gpu/`](./code/tabm_realmlp_gpu/) (`model.ipynb` + `kernel-metadata.json`): 5-Fold `TabM_D_Classifier` (`tabm_k=32`) + `RealMLP_TD_Classifier` on GPU.
+- [`code/catboost_gpu/`](./code/catboost_gpu/) (`model.ipynb` + `kernel-metadata.json`): 5-Fold nested `Spline-GAM` + GPU Residual CatBoost (`depth=4, 5`) + Standalone CatBoost (`depth=6`).
