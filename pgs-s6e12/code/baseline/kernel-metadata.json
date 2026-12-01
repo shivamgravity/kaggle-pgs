@@ -1,0 +1,18 @@
+{
+  "id": "shivamgravity/pgs-s6e12-baseline",
+  "title": "PGS S6E12 Baseline",
+  "code_file": "baseline.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "machine_shape": "",
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e12"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
