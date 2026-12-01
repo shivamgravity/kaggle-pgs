@@ -1,0 +1,18 @@
+{
+  "id": "shivamgravity/pgs-s6e12-adversarial-validation",
+  "title": "PGS S6E12 Adversarial Validation",
+  "code_file": "av.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "machine_shape": "",
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e12"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
