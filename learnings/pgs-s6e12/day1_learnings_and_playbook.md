@@ -1,7 +1,10 @@
 # PGS-S6E12 — Learnings Log
 
 - **Setup:** `699,689` train / `299,867` test (`17.79%` positive, `0` nulls), Adversarial AUC = **`0.50050`** (i.i.d.), fixed `StratifiedKFold(5, shuffle=True, random_state=42)`.
-- **Current Best:** Nested Ridge Stack v5 (19 models) = **`0.837103` OOF AUC** (`0.349692` LogLoss, `5/5` folds won vs `v4`) / **`0.83846` Public LB** (Ref `60660834`, **Rank `1,248 / 3,233`**, **`+514` ranks today**).
+- **Current Best:** Nested Ridge Stack v8 (24 models) = **`0.837135` OOF AUC** (`0.349664` LogLoss, `4/5` folds vs `v6`, `max_sd=0.0215` — queued for Dec 30 submit) | Verified LB best so far: Stack v6 = **`0.837123` CV** / **`0.83849` Public LB** (Ref `60661765`, **Rank `1,231 / 3,235`**).
+9. **Calibrated `RealMLP-TD` Exact GPU (`use_ls=False`):** Fixing label-smoothing miscalibration + adding exact tokens, 6 score categorical embeddings, and inner-10F TE jumped **`RealMLP-TD` by `+0.003711` AUC (`0.832385 → 0.836096`) and `-0.013458` LL (`0.364104 → 0.350646`)** in 16 min (`logit -2.210±1.634`, `r=0.9939` vs XGB, `0.9931` vs CB, `0.9840` vs TabM). Lifted **Stack v8** to **`0.837135` (`LL=0.349664`, `max_sd=0.0215`)** and **Zero-Orig 22m Hedge** to **`0.837115` (`LL=0.349680`)**!
+7. **Exact-Token CatBoost GPU (`exact_cb4` / `exact_cb6`):** Native ordered target stats on exact `monthly_income` + 13 discrete numerics + dec1/MI chunks jumped CatBoost **`+0.000630`** (`std_cb6` `0.835877` → **`exact_cb4` `0.836507`**, **`exact_cb6` `0.836490`**) and pushed Stack v6 to **`0.837123` CV / `0.83849` LB** (`Simplex LL` also crossed `0.837001`).
+8. **GBDT Saturation Confirmed (`pure_te_lgb4/xgb3`):** Adding 2 more pure-synthetic TE trees (`0.836599` / `0.836539`) tied Stack v6 (`0.837123`, `LL: 0.349676 → 0.349673`, `3/5` folds), proving more same-family trees are tapped out. **Huge hedge win:** `Zero-Orig 21m Hedge` jumped **`0.836961 → 0.837106` (`+0.000145`, `LL=0.349685`)**! Remaining leverage is **true model-family diversity** (`realmlp_exact_gpu`, currently queued on Kaggle T4 GPU, since raw `tabm_gpu` still commands `+0.172` weight!).
 
 ## Key Findings So Far
 1. **Smooth Core + Order-2/3 Interactions:** `LR` (`0.831049`) → `1D Spline-GAM` (`0.833026`) → shallow residual GBDTs on GAM log-odds (`res_xgb2` `0.836331`, `res_xgb3` `0.836293`, `res_lgb4` `0.836244`).
