@@ -1,0 +1,17 @@
+{
+  "id": "shivamgravity/pgs-s6e12-plr-swiglu-tpu",
+  "title": "pgs-s6e12-plr-swiglu-tpu",
+  "code_file": "model.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "true",
+  "enable_internet": "false",
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e12"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

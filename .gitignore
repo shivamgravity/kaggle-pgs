@@ -3,6 +3,7 @@ dataset/
 submissions/
 submission/
 oof_preds/
+oof_preds_ext_*/
 private/
 output/
 external_models/
